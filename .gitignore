@@ -1,0 +1,14 @@
+# Binarios
+ordenacao
+test_ordenacao
+*.exe
+*.out
+*.o
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Temporarios
+*.tmp
+*.log
